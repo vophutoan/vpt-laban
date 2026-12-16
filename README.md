@@ -1,3 +1,3 @@
-# Phong Thủy Bát Trạch — La bàn số theo tuổi
+# Bát Trạch Phú Toàn — Xem hướng nhà theo cung mệnh
 
-Bản v1.5.3. Mở index.html hoặc GitHub Pages để dùng.
+Bản v1.6.4. Mở index.html hoặc GitHub Pages để dùng.
