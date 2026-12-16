@@ -10,7 +10,7 @@ thành viên, xuất ảnh la bàn/PNG/PDF và link chia sẻ.
 
 - Bản live: https://vophutoan.github.io/vpt-laban/
 - Trang chính: https://vophutoan.com/apps/vpt-laban/
-- Phiên bản: v1.7.8
+- Phiên bản: v1.8.1
 
 ## Quy ước của app
 
